@@ -34,10 +34,10 @@ Two versions coexist, and they mean different things:
 - The **release tag** (`v1.2.3`) names this repackaging: the Dockerfile,
   entrypoint, and compose wiring around the client.
 - `VERSION` / `HATH_VERSION` (`1.6.4`) names the **upstream client blob**
-  inside the image, pinned in `docker-compose.yml` and the `build` recipe.
+  inside the image, pinned in `compose.yml` and the `build` recipe.
 
 `just bump` writes only `VERSION`; moving the client itself means changing
-`HATH_VERSION` in `docker-compose.yml` (and the `.justfile` build recipe
+`HATH_VERSION` in `compose.yml` (and the `.justfile` build recipe
 default) in a normal commit, which the next ship run then releases.
 
 Each release ships `ghcr.io/delnegend/hath-server-container:<version>` and

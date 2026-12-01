@@ -15,7 +15,7 @@
 ## Quick Start
 
 ```bash
-# 1. Set your client ID and key in docker-compose.yml
+# 1. Set your client ID and key in compose.yml
 #    (HATH_CLIENT_ID, HATH_CLIENT_KEY, plus TZ for your timezone)
 
 # 2. Start it

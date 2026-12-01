@@ -2,8 +2,8 @@
 
 ## Run with Docker Compose
 
-1. Clone or download `docker-compose.yml`.
-2. Configure your client credentials in `docker-compose.yml` or a `.env` file:
+1. Clone or download `compose.yml`.
+2. Configure your client credentials in `compose.yml` or a `.env` file:
    - `HATH_CLIENT_ID`: Your client ID from the H@H management page.
    - `HATH_CLIENT_KEY`: Your client key.
    - `TZ`: Host timezone (e.g. `UTC` or `America/New_York`).

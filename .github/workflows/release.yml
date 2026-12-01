@@ -87,9 +87,9 @@ jobs:
         uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4
 
       # The client version is a fact about the tree, not the tag.
-      - name: Resolve HATH_VERSION from docker-compose.yml
+      - name: Resolve HATH_VERSION from compose.yml
         env:
-          COMPOSE_FILE: docker-compose.yml
+          COMPOSE_FILE: compose.yml
         run: sed -n 's/^[[:space:]]*-[[:space:]]*HATH_VERSION=//p' "$COMPOSE_FILE" | head -n1 > hath_version.txt && test -s hath_version.txt && cat hath_version.txt
 
       - name: Read HATH_VERSION into the environment
